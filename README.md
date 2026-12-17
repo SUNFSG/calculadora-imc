@@ -8,3 +8,5 @@ O usuário informa o peso e a altura e a página mostra o IMC e a classificaçã
 - HTML
 - CSS
 - JavaScript
+
+**Acesse:** https://sunfsg.github.io/calculadora-imc/
